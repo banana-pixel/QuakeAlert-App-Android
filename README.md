@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Archived / Deprecated:** This legacy Android client repository is no longer maintained.
+> Active development has moved to the unified **QuakeAlert** monorepo: [**banana-pixel/QuakeAlert (`android/`)**](https://github.com/banana-pixel/QuakeAlert/tree/main/android).
+> Prebuilt APK releases are published at https://github.com/banana-pixel/QuakeAlert/releases.
+
+---
+
 <p align="center">
   <img src="docs/icon.png" alt="QuakeAlert" width="128">
 </p>
